@@ -1,0 +1,3 @@
+Animal elements are CC0 and from Kenney's Animal Pack Redux (https://www.kenney.nl/assets/animal-pack-redux) edited into a spritesheet by Thomas Methven
+
+The background is by Thomas Methven and CC0.
